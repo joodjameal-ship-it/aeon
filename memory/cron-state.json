@@ -1,6 +1,6 @@
 {
   "heartbeat": {
-    "last_status": "success",
+    "last_status": "dispatched",
     "last_success": "2026-12-13T09:07:47Z",
     "total_runs": 5,
     "total_successes": 5,
@@ -8,11 +8,11 @@
     "consecutive_failures": 0,
     "success_rate": 1,
     "last_error": null,
-    "last_dispatch": "2026-12-13T09:07:15Z"
+    "last_dispatch": "2026-12-14T09:48:02Z"
   },
   "github-trending": {
-    "last_dispatch": "2026-12-13T09:07:15Z",
-    "last_status": "success",
+    "last_dispatch": "2026-12-14T09:48:02Z",
+    "last_status": "dispatched",
     "last_success": "2026-12-13T09:07:41Z",
     "total_runs": 4,
     "total_successes": 4,
@@ -20,5 +20,9 @@
     "consecutive_failures": 0,
     "success_rate": 1,
     "last_error": null
+  },
+  "idea-forge": {
+    "last_dispatch": "2026-12-14T09:48:02Z",
+    "last_status": "dispatched"
   }
 }
