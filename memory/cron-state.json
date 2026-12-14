@@ -31,5 +31,9 @@
     "consecutive_failures": 0,
     "success_rate": 1,
     "last_error": null
+  },
+  "aeon-doctor": {
+    "last_dispatch": "2026-12-14T15:59:40Z",
+    "last_status": "dispatched"
   }
 }
